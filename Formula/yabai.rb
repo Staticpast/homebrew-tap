@@ -2,8 +2,8 @@
 class Yabai < Formula
   desc "Tiling window manager, unofficial Staticpast build for macOS 27"
   homepage "https://github.com/Staticpast/yabai"
-  url "https://github.com/Staticpast/yabai/releases/download/v8.0.1/yabai-staticpast.tar.gz"
-  sha256 "ad93098ea0881eab1141c106f36c1e8b66eaa9bae8af8cd20a606972a1e8c2c2"
+  url "https://github.com/Staticpast/yabai/releases/download/v8.0.2/yabai-staticpast.tar.gz"
+  sha256 "0db354ea29d766a0cc3811ff963b8c92fd04b3cb13f0715c8555fad7b1c4ccea"
   license "MIT"
 
   depends_on macos: :golden_gate
