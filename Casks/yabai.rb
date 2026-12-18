@@ -1,7 +1,7 @@
 # `scripts/write-cask.sh` in Staticpast/yabai writes this file at each release.
 cask "yabai" do
-  version "8.3.0"
-  sha256 "2110a71277152e7aaefacef65ef5c78cda0754b10cbbe6efecd4d4c56a600d7b"
+  version "8.3.1"
+  sha256 "1508ff055732738c97a1dd8b31d2cfd08a7668e111f315f997a74e37b7abdd7f"
 
   url "https://github.com/Staticpast/yabai/releases/download/v#{version}/yabai-staticpast.zip"
   name "Yabai by Staticpast"
